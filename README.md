@@ -170,8 +170,8 @@ Learn the core strategies for building multi-step AI systems — chaining, routi
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/jaygaha/Building-with-the-Claude-API.git
-   cd Building-with-the-Claude-API
+   git clone https://github.com/solidgoldmagickarp/building_with_claude_api.git
+   cd building_with_claude_api
    ```
 
 2. Create and activate a virtual environment:
@@ -191,7 +191,15 @@ Learn the core strategies for building multi-step AI systems — chaining, routi
    ```
    Then edit `.env` and add your Anthropic API key.
 
-5. Launch Jupyter:
+5. Register the notebook filter so git tracks code only, not cell outputs:
+   ```bash
+   bash tools/setup_git_filters.sh
+   ```
+   Git filter settings live in `.git/config`, which is not tracked, so each clone
+   runs this once. Outputs stay visible in your local notebooks — they are only
+   stripped on the way into a commit.
+
+6. Launch Jupyter:
    ```bash
    jupyter notebook
    ```

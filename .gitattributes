@@ -1,0 +1,3 @@
+# Track notebook code only -- outputs are stripped on the way into git.
+# Requires the local filter to be registered once: bash tools/setup_git_filters.sh
+*.ipynb filter=nbstrip
